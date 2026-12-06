@@ -63,7 +63,7 @@
 		"@tiptap/pm": "^3.33.1",
 		"@tiptap/starter-kit": "^3.33.1",
 		"lowlight": "^3.3.0",
-		"dompurify": "^3.4.17"
+		"dompurify": "^3.5.0"
 	},
 	"overrides": {
 		"prosemirror-view": "^1.42.9",
